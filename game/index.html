@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tidebell Harbor — a dawn fishing game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10222e; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: Georgia, 'Times New Roman', serif; color: #d8ecf2; }
+  canvas#game { background: #0a1a22; image-rendering: auto; }
+  canvas#game { display: block; }
+  #status { width: 1280px; max-width: 100%; box-sizing: border-box; padding: 10px 12px; font-size: 14px; letter-spacing: 0.5px; color: #9fc6d3; border-top: 1px solid #1e3a47; margin-top: 6px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Tidebell Harbor fishing game"></canvas>
+<div id="status">Warming the harbor…</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
